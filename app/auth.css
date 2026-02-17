@@ -1,0 +1,314 @@
+/* Authentication Pages Styles */
+.login-section,
+.register-section {
+  padding: 120px 0 80px;
+  background-color: var(--dark-color);
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-form-container {
+  background-color: #1e1e1e;
+  border-radius: var(--border-radius-lg);
+  padding: 40px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-form-container h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: var(--white-color);
+}
+
+.auth-form-container p {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--gray-color);
+}
+
+.auth-form {
+  margin-bottom: 20px;
+}
+
+.auth-form .form-group {
+  margin-bottom: 20px;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"],
+.auth-form input[type="tel"] {
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  color: var(--text-color);
+}
+
+.auth-form input.error {
+  border-color: var(--error-color);
+}
+
+.error-message {
+  color: var(--error-color);
+  font-size: 0.85rem;
+  margin-top: 5px;
+  display: block;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.remember-me input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+}
+
+.forgot-password {
+  color: var(--primary-color);
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 20px;
+  color: var(--gray-color);
+}
+
+.auth-footer a {
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Additional styles for about, contact, and booking pages */
+.about-hero,
+.contact-hero,
+.cars-hero,
+.booking-hero {
+  position: relative;
+  height: 300px;
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(138, 43, 226, 0.6)),
+    url("/placeholder.svg?height=600&width=1200");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white-color);
+  margin-top: 80px;
+}
+
+.about-hero h1,
+.contact-hero h1,
+.cars-hero h1,
+.booking-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: var(--white-color);
+}
+
+.our-story,
+.our-mission {
+  padding: 80px 0;
+  background-color: var(--dark-color);
+}
+
+.story-content,
+.mission-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.story-text h2,
+.mission-text h2 {
+  text-align: left;
+  margin-bottom: 30px;
+  color: var(--white-color);
+}
+
+.story-text p,
+.mission-text p {
+  color: var(--gray-color);
+  margin-bottom: 20px;
+}
+
+.story-image img,
+.mission-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: var(--shadow-md);
+}
+
+.mission-points {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mission-point {
+  display: flex;
+  gap: 15px;
+}
+
+.point-icon {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+}
+
+.point-text h4 {
+  margin-bottom: 5px;
+  color: var(--white-color);
+}
+
+.point-text p {
+  color: var(--gray-color);
+}
+
+/* Contact page styles */
+.contact-info {
+  padding: 80px 0;
+  background-color: var(--dark-color);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.contact-card {
+  text-align: center;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #1e1e1e;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+}
+
+.contact-card:hover {
+  transform: translateY(-10px);
+}
+
+.contact-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+}
+
+.contact-icon i {
+  font-size: 1.8rem;
+  color: var(--white-color);
+}
+
+.contact-card h3 {
+  margin-bottom: 15px;
+  color: var(--white-color);
+}
+
+.contact-card p {
+  color: var(--gray-color);
+  line-height: 1.8;
+}
+
+/* Booking page styles */
+.booking-form-section {
+  padding: 80px 0;
+  background-color: var(--dark-color);
+}
+
+.booking-container {
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+
+.booking-steps {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  background-color: #121212;
+  color: var(--white-color);
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  opacity: 0.5;
+  transition: var(--transition);
+}
+
+.step.active {
+  opacity: 1;
+}
+
+.step-number {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+  font-weight: 600;
+}
+
+.booking-form {
+  padding: 40px;
+}
+
+/* Responsive styles */
+@media (max-width: 992px) {
+  .story-content,
+  .mission-content {
+    grid-template-columns: 1fr;
+  }
+
+  .story-image,
+  .mission-image {
+    order: -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .mission-point {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .booking-steps {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
